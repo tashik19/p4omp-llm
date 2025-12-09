@@ -8,7 +8,6 @@ from config import BENCHMARKS, INPUT_ROOT, LLM_ROOT
 from scripts.utils import read_text, write_text, compile_c
 
 
-# --------- YOU MUST IMPLEMENT THIS ---------
 def call_llm(prompt: str, model_name: str = "your-llm") -> str:
     """
     Placeholder for actual LLM call.
